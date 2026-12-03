@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" size="560,580" bkcolor="#FF101828">
+    <Font id="0" name="微软雅黑" size="12" bold="false" shared="false" />
+    <Font id="1" name="微软雅黑" size="10" bold="false" shared="false" />
+    <Font id="3" name="微软雅黑" size="12" bold="true" shared="false" />
+    <VerticalLayout bkcolor="#FF101828">
+
+        <!-- 标题栏 -->
+        <HorizontalLayout height="40" bkcolor="#FF101828" childvalign="vcenter">
+            <Control width="14"/>
+            <Label width="16" height="16" bkimage="file='image/icon_list.png'" padding="0,2,0,2"/>
+            <Label text="考勤明细 · 近一个月走势" font="3" textcolor="#FFE4EAF4" autocalcwidth="true" padding="6,2,0,0"/>
+            <Control/>
+            <Button name="close_btn" width="32" height="24" normalimage="file='image/winbtn_close.png'" hotimage="file='image/winbtn_close_hover.png'" pushedimage="file='image/winbtn_close_hover.png'"/>
+            <Control width="6"/>
+        </HorizontalLayout>
+
+        <Control height="8"/>
+
+        <!-- 员工信息 -->
+        <HorizontalLayout height="24">
+            <Control width="16"/>
+            <Label text="姓名" font="1" textcolor="#FFA0AEC0" width="46" align="vcenter"/>
+            <Label name="det_name" text="-" font="0" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter" padding="6,0,0,0"/>
+            <Control width="24"/>
+            <Label text="工号" font="1" textcolor="#FFA0AEC0" width="46" align="vcenter"/>
+            <Label name="det_no" text="-" font="0" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter" padding="6,0,0,0"/>
+            <Control width="24"/>
+            <Label text="部门" font="1" textcolor="#FFA0AEC0" width="46" align="vcenter"/>
+            <Label name="det_dept" text="-" font="0" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter" padding="6,0,0,0"/>
+            <Control width="24"/>
+            <Label text="人脸" font="1" textcolor="#FFA0AEC0" width="46" align="vcenter"/>
+            <Label name="det_face" text="-" font="0" textcolor="#FF10B981" autocalcwidth="true" align="vcenter" padding="6,0,0,0"/>
+            <Control/>
+        </HorizontalLayout>
+
+        <Control height="8"/>
+        <HorizontalLayout height="20">
+            <Control width="16"/>
+            <Label width="16" height="16" bkimage="file='image/icon_chart.png'" padding="0,2,0,2"/>
+            <Label text="近 30 天考勤走势" font="3" textcolor="#FF2DDCF0" autocalcwidth="true" padding="6,2,0,0"/>
+            <Control/>
+            <Label name="det_summary" text="" font="1" textcolor="#FF6EEAF5" autocalcwidth="true" align="vcenter" padding="0,2,0,0"/>
+            <Control width="16"/>
+        </HorizontalLayout>
+        <Control height="4"/>
+        <!-- 走势图（代码创建 CAttTrendChartUI 填充） -->
+        <VerticalLayout name="chart_area" inset="16,0,16,0" height="200">
+        </VerticalLayout>
+
+        <Control height="8"/>
+        <HorizontalLayout height="18">
+            <Control width="16"/>
+            <Label name="det_count" text="近 30 天记录共 0 条" font="1" textcolor="#FF6B7A94" autocalcwidth="true" align="vcenter"/>
+            <Control/>
+        </HorizontalLayout>
+        <Control height="4"/>
+
+        <!-- 记录列表（近 30 天，最新在前） -->
+        <VerticalLayout inset="16,0,16,0">
+            <List name="det_list" bkcolor="#FF101828" vscrollbar="true"/>
+        </VerticalLayout>
+
+        <Control height="10"/>
+        <HorizontalLayout height="36">
+            <Control/>
+            <Button name="btn_close_ok" text="关闭" font="0" width="110" height="36"
+                    textcolor="#FFC9D4E4"
+                    normalimage="file='image/btn_secondary_normal.png'"
+                    hotimage="file='image/btn_secondary_hover.png'"
+                    pushedimage="file='image/btn_secondary_pressed.png'"/>
+            <Control/>
+        </HorizontalLayout>
+        <Control height="12"/>
+    </VerticalLayout>
+</Window>

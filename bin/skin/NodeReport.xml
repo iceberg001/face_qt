@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VerticalLayout bkcolor="#FF0D1626">
+<VerticalLayout>
+
+    <!-- 标题 + 导出报表 -->
+    <HorizontalLayout height="46" childvalign="vcenter">
+		<Control/>
+        <VerticalLayout width="120">
+            <Label text="统计报表" font="4" textcolor="#FFE4EAF4" height="28"/>
+        </VerticalLayout>
+		<Control/>
+    </HorizontalLayout>
+	<VerticalLayout inset="10,10,10,10" >
+		<!-- 筛选行（btn_secondary 148x46 原尺寸） -->
+		<HorizontalLayout height="46" childpadding="10" bkimage="file='image/panel_chart.png'" inset="10,10,10,10">
+			<Control width="14"/>
+			<Button name="btn_date_filter" text="日期筛选" font="0" height="26" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'" pushedimage="file='image/btn_secondary_pressed.png'"/>
+			<Button name="btn_dept_filter" text="全部部门" font="0" height="26" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'" pushedimage="file='image/btn_secondary_pressed.png'"/>
+			<Button name="btn_export_excel" text="导出 Excel" font="0" height="26" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'"  pushedimage="file='image/btn_secondary_pressed.png'"/>
+			<Button name="btn_export_report" text="导出报表" font="0" height="26" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'"  pushedimage="file='image/btn_secondary_pressed.png'"/>
+			<Control width="14"/>
+		</HorizontalLayout>
+
+		<!-- 4个统计卡（panel_card 260x56 原尺寸，2x2） -->
+		<Control height="6"/>
+		<HorizontalLayout height="56"  childpadding="10" bkimage="file='image/panel_chart.png'" inset="10,10,10,10">
+				<Control width="14"/>
+			<VerticalLayout bkimage="file='image/panel_card.png'" childvalign="vcenter">
+				<HorizontalLayout height="20">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_stat_users.png'" padding="0,2,0,2"/>
+					<Label text="应出勤人数" font="1" textcolor="#FFA0AEC0" autocalcwidth="true" padding="6,2,0,0"/>
+					<Control/>
+					<Label name="rp_total" text="0" font="3" textcolor="#FFE4EAF4" width="50" align="center" padding="0,0,10,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout bkimage="file='image/panel_card.png'" childvalign="vcenter">
+				<HorizontalLayout height="20">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_check_circle.png'" padding="0,2,0,2"/>
+					<Label text="实出勤人数" font="1" textcolor="#FFA0AEC0" autocalcwidth="true" padding="6,2,0,0"/>
+					<Control/>
+					<Label name="rp_present" text="0" font="3" textcolor="#FF24BE78" width="50" align="center" padding="0,0,10,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout bkimage="file='image/panel_card.png'" childvalign="vcenter">
+				<HorizontalLayout height="20">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_stat_chart.png'" padding="0,2,0,2"/>
+					<Label text="出勤率" font="1" textcolor="#FFA0AEC0" autocalcwidth="true" padding="6,2,0,0"/>
+					<Control/>
+					<Label name="rp_rate" text="0.0%" font="3" textcolor="#FF2DDCF0" width="50" align="center" padding="0,0,10,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout bkimage="file='image/panel_card.png'" childvalign="vcenter">
+				<HorizontalLayout height="20">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_stat_warning.png'" padding="0,2,0,2"/>
+					<Label text="异常人次" font="1" textcolor="#FFA0AEC0" autocalcwidth="true" padding="6,2,0,0"/>
+					<Control/>
+					<Label name="rp_abnormal" text="0" font="3" textcolor="#FFFA9C3C" width="50" align="center" padding="0,0,10,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<Control width="14"/>
+		</HorizontalLayout>
+		<Control height="6"/>
+		<!-- 两个图表（panel_chart 1120x250 背景，Chart 控件布局尺寸） -->
+		<Control height="6"/>
+		<HorizontalLayout height="130"  bkimage="file='image/panel_chart.png'">
+			<Control width="14"/>
+			<VerticalLayout >
+				<Control height="6"/>
+				<HorizontalLayout height="16">
+					<Control width="10"/>
+					<Label text="近 7 日出勤趋势" font="1" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+				</HorizontalLayout>
+				<Chart name="chart_trend" charttype="line" height="104"/>
+			</VerticalLayout>
+			<Control width="10"/>
+			<VerticalLayout >
+				<Control height="6"/>
+				<HorizontalLayout height="16">
+					<Control width="10"/>
+					<Label text="各部门出勤对比" font="1" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+				</HorizontalLayout>
+				<Chart name="chart_dept" charttype="bar" height="104"/>
+			</VerticalLayout>
+			<Control width="14"/>
+		</HorizontalLayout>
+
+		<!-- 考勤明细表（panel_table 1120x340 背景） -->
+		<Control height="6"/>
+		<VerticalLayout bkimage="file='image/panel_table.png'">
+			<Control height="6"/>
+			<HorizontalLayout height="18">
+				<Control width="12"/>
+				<Label text="考勤明细" font="3" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter"/>
+				<Control/>
+			</HorizontalLayout>
+			<List name="report_table" bkcolor="#FF101828" vscrollbar="true"/>
+			<HorizontalLayout height="30">
+				<Control width="12"/>
+				<Label name="page_info" text="第 1/1 页 共 0 条" font="1" textcolor="#FF6B7A94" autocalcwidth="true" align="vcenter"/>
+				<Control/>
+				<Button name="btn_prev_page" text="上一页" font="0" width="60" height="25"
+						textcolor="#FFC9D4E4"
+						normalimage="file='image/btn_secondary_normal.png'"
+						hotimage="file='image/btn_secondary_hover.png'"
+						pushedimage="file='image/btn_secondary_pressed.png'"/>
+				<Control width="10"/>
+				<Button name="btn_next_page" text="下一页" font="0" width="60" height="25"
+						textcolor="#FFC9D4E4"
+						normalimage="file='image/btn_secondary_normal.png'"
+						hotimage="file='image/btn_secondary_hover.png'"
+						pushedimage="file='image/btn_secondary_pressed.png'"/>
+				<Control width="14"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</VerticalLayout>
+</VerticalLayout>

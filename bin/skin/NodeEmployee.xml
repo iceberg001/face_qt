@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VerticalLayout bkcolor="#FF0D1626">
+<VerticalLayout>
+
+    <!-- 标题 -->
+    <HorizontalLayout height="40">
+		<Control/>
+        <VerticalLayout width="120">
+            <Label text="人员管理" font="4" textcolor="#FFE4EAF4" height="28"/>
+        </VerticalLayout>
+        <Control/>
+        <Label text="共 " font="1" textcolor="#FF6B7A94" autocalcwidth="true" align="vcenter"/>
+        <Label name="emp_count" text="0" font="1" textcolor="#FF2DDCF0" autocalcwidth="true" align="vcenter"/>
+        <Label text=" 名员工" font="1" textcolor="#FF6B7A94" autocalcwidth="true" align="vcenter"/>
+        <Control width="14"/>
+    </HorizontalLayout>
+
+    <HorizontalLayout inset="10,10,10,10">
+
+        <!-- 员工列表（添加员工改为弹框，列表占满） -->
+        <VerticalLayout bkimage="file='image/panel_panel.png'">
+            <Control height="10"/>
+            <HorizontalLayout height="20">
+                <Control width="14"/>
+                <Label width="16" height="16" bkimage="file='image/icon_list.png'" padding="0,2,0,2"/>
+                <Label text="员工列表" font="3" textcolor="#FFE4EAF4" autocalcwidth="true" padding="6,2,0,0"/>
+                <Label name="emp_tip" text="" font="1" textcolor="#FF24BE78" autocalcwidth="true" padding="10,2,0,0"/>
+                <Control/>
+            </HorizontalLayout>
+            <Control height="8"/>
+            <HorizontalLayout height="46">
+                <Control width="14"/>
+                <Edit name="emp_search" height="36" bkcolor="#FF182238" bordercolor="#FF30405A" bordersize="1"
+                      textcolor="#FFE4EAF4" textpadding="8,8,0,0" font="0"/>
+                <Control width="6"/>
+                <Button name="btn_emp_search" text="搜索" font="0" width="94" height="46"
+                        textcolor="#FFC9D4E4"
+                        normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'"  pushedimage="file='image/btn_secondary_pressed.png'"/>
+                <Control/>
+                <Button name="btn_emp_add" text="添加员工" font="0" width="155" height="46"
+                        textcolor="#FF06202A"
+                        normalimage="file='image/btn_primary_normal.png'"
+                        hotimage="file='image/btn_primary_hover.png'"
+                        pushedimage="file='image/btn_primary_pressed.png'"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+            <Control height="8"/>
+            <List name="emp_list" bkcolor="#FF101828" vscrollbar="true"/>
+            <Control height="10"/>
+        </VerticalLayout>
+
+    </HorizontalLayout>
+    <Control height="8"/>
+</VerticalLayout>
+</VerticalLayout>

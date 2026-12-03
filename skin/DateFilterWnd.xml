@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" size="320,224" bkcolor="#FF101828">
+    <Font id="0" name="微软雅黑" size="12" bold="false" shared="false" />
+    <Font id="1" name="微软雅黑" size="10" bold="false" shared="false" />
+    <Font id="3" name="微软雅黑" size="12" bold="true" shared="false" />
+    <VerticalLayout bkcolor="#FF101828">
+
+        <!-- 标题栏 -->
+        <HorizontalLayout height="40" bkcolor="#FF101828" childvalign="vcenter">
+            <Control width="14"/>
+            <Label width="16" height="16" bkimage="file='image/icon_calendar.png'" padding="0,2,0,2"/>
+            <Label text="日期筛选" font="3" textcolor="#FFE4EAF4" autocalcwidth="true" padding="6,2,0,0"/>
+            <Control/>
+            <Button name="close_btn" width="32" height="24" normalimage="file='image/winbtn_close.png'" hotimage="file='image/winbtn_close_hover.png'" pushedimage="file='image/winbtn_close_hover.png'"/>
+            <Control width="6"/>
+        </HorizontalLayout>
+
+        <Control height="12"/>
+
+        <!-- 日期输入 -->
+        <HorizontalLayout height="36">
+            <Control width="16"/>
+            <Label text="日期" font="1" textcolor="#FFA0AEC0" width="46" align="vcenter"/>
+            <Edit name="date_edit" height="36" bkimage="file='image/input_normal.png'"
+                  textcolor="#FFE4EAF4" textpadding="8,8,0,0" font="0"/>
+            <Control width="16"/>
+        </HorizontalLayout>
+
+        <Control height="8"/>
+
+        <!-- 快捷选择 -->
+        <HorizontalLayout height="32">
+            <Control width="16"/>
+            <Button name="btn_today" text="今天" font="0" width="86" height="32"
+                    textcolor="#FFC9D4E4"
+                    normalimage="file='image/btn_secondary_normal.png'"
+                    hotimage="file='image/btn_secondary_hover.png'"
+                    pushedimage="file='image/btn_secondary_pressed.png'"/>
+            <Control width="8"/>
+            <Button name="btn_yesterday" text="昨天" font="0" width="86" height="32"
+                    textcolor="#FFC9D4E4"
+                    normalimage="file='image/btn_secondary_normal.png'"
+                    hotimage="file='image/btn_secondary_hover.png'"
+                    pushedimage="file='image/btn_secondary_pressed.png'"/>
+            <Control width="8"/>
+            <Button name="btn_2daysago" text="前天" font="0" width="86" height="32"
+                    textcolor="#FFC9D4E4"
+                    normalimage="file='image/btn_secondary_normal.png'"
+                    hotimage="file='image/btn_secondary_hover.png'"
+                    pushedimage="file='image/btn_secondary_pressed.png'"/>
+            <Control/>
+        </HorizontalLayout>
+
+        <Control height="8"/>
+        <Label name="date_tip" text="" font="1" textcolor="#FF24BE78" height="18" align="center"/>
+        <Control height="4"/>
+
+        <!-- 按钮 -->
+        <HorizontalLayout height="36">
+            <Control/>
+            <Button name="btn_ok" text="确认" font="0" width="110" height="36"
+                    textcolor="#FF06202A"
+                    normalimage="file='image/btn_primary_normal.png'"
+                    hotimage="file='image/btn_primary_hover.png'"
+                    pushedimage="file='image/btn_primary_pressed.png'"/>
+            <Control width="10"/>
+            <Button name="btn_cancel" text="取消" font="0" width="110" height="36"
+                    textcolor="#FFC9D4E4"
+                    normalimage="file='image/btn_secondary_normal.png'"
+                    hotimage="file='image/btn_secondary_hover.png'"
+                    pushedimage="file='image/btn_secondary_pressed.png'"/>
+            <Control/>
+        </HorizontalLayout>
+        <Control height="12"/>
+    </VerticalLayout>
+</Window>

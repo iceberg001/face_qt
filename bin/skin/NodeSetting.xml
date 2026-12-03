@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VerticalLayout bkcolor="#FF0D1626">
+	<VerticalLayout>
+
+		<HorizontalLayout height="40">
+			<Control/>
+			<VerticalLayout width="120">
+				<Label text="系统设置" font="4" textcolor="#FFE4EAF4" height="28"/>
+			</VerticalLayout>
+			<Control/>
+		</HorizontalLayout>
+
+		<HorizontalLayout inset="10,10,10,10">
+			<Control width="14"/>
+			<VerticalLayout bkimage="file='image/panel_panel.png'">
+				<!-- 人脸识别参数 -->
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_face.png'" padding="0,3,0,3"/>
+					<Label text="人脸识别参数" font="3" textcolor="#FF2DDCF0" autocalcwidth="true" padding="6,3,0,0"/>
+					<Control/>
+				</HorizontalLayout>
+				<Control height="8"/>
+
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label text="匹配阈值" font="1" textcolor="#FFE4EAF4" width="100" align="vcenter"/>
+					<Control width="16"/>
+					<Label name="set_threshold_val" text="50%" font="1" textcolor="#FF2DDCF0" width="50" align="right"/>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="18">
+					<Control width="16"/>
+					<Slider name="set_threshold" height="14" min="20" max="80" value="50"
+					        bkimage="file='image/slider_track.png' corner='0,3,0,3'"
+					        foreimage="file='image/slider_fill.png' corner='0,3,0,3'"
+					        thumbimage="file='image/slider_thumb.png'"
+					        thumbhotimage="file='image/slider_thumb_hover.png'"
+					        thumbsize="14,14"/>
+					<Control width="16"/>
+				</HorizontalLayout>
+				<HorizontalLayout height="16">
+					<Control width="16"/>
+					<Label text="阈值越低越严格，建议 35% - 50%" font="1" textcolor="#FF6B7A94" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+				</HorizontalLayout>
+				<Control height="10"/>
+
+				<HorizontalLayout height="28">
+					<Control width="16"/>
+					<Label text="活体检测（防照片攻击）" font="1" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+					<Option name="set_antispoof" width="34" height="16" selected="true" default="SwitchBtn"/>
+					<Control width="16"/>
+				</HorizontalLayout>
+				<Control height="12"/>
+
+				<!-- 摄像头参数 -->
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_camera.png'" padding="0,3,0,3"/>
+					<Label text="摄像头参数" font="3" textcolor="#FF2DDCF0" autocalcwidth="true" padding="6,3,0,0"/>
+					<Control/>
+				</HorizontalLayout>
+				<Control height="4"/>
+				<HorizontalLayout height="46" childvalign="vcenter">
+					<Control width="16"/>
+					<Label text="画面旋转" font="1" textcolor="#FFE4EAF4" width="100" align="vcenter"/>
+					<Label name="set_rotate_val" text="0°" font="1" textcolor="#FF2DDCF0" width="70" align="vcenter"/>
+					<Control width="10"/>
+					<Button name="btn_rotate" text="旋转 90°" font="0" width="70" height="30" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'"  pushedimage="file='image/btn_secondary_pressed.png'"/>
+					<Control/>
+					<Control width="16"/>
+				</HorizontalLayout>
+				<HorizontalLayout height="46" childvalign="vcenter">
+					<Control width="16"/>
+					<Label text="识别模型" font="1" textcolor="#FFE4EAF4" width="100" align="vcenter"/>
+					<Label name="set_model_name" text="buffalo_l" font="1" textcolor="#FF2DDCF0" width="70" align="vcenter"/>
+					<Control width="10"/>
+					<Button name="btn_model" text="切换模型" font="0" width="70" height="30" textcolor="#FFC9D4E4" normalimage="file='image/btn_secondary_normal.png'" hotimage="file='image/btn_secondary_hover.png'"  pushedimage="file='image/btn_secondary_pressed.png'"/>
+					<Control/>
+					<Control width="16"/>
+				</HorizontalLayout>
+				<Control height="12"/>
+
+				<!-- 设备信息 -->
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label width="16" height="16" bkimage="file='image/icon_settings.png'" padding="0,3,0,3"/>
+					<Label text="设备信息" font="3" textcolor="#FF2DDCF0" autocalcwidth="true" padding="6,3,0,0"/>
+					<Control/>
+				</HorizontalLayout>
+				<Control height="4"/>
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label text="设备编号" font="1" textcolor="#FFA0AEC0" width="100" align="vcenter"/>
+					<Label name="set_device" text="KQ-001" font="1" textcolor="#FFE4EAF4" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="22">
+					<Control width="16"/>
+					<Label text="模型状态" font="1" textcolor="#FFA0AEC0" width="100" align="vcenter"/>
+					<Label name="set_model_status" text="未加载" font="1" textcolor="#FFF05674" autocalcwidth="true" align="vcenter"/>
+					<Control/>
+				</HorizontalLayout>
+
+				<Control/>
+				<Label name="set_tip" text="" font="1" textcolor="#FF24BE78" height="16" align="center"/>
+				<HorizontalLayout height="46">
+					<Control/>
+					<Button name="btn_save_setting" text="保存设置" font="0" width="155" height="46"
+							textcolor="#FF06202A"
+							normalimage="file='image/btn_primary_normal.png'"
+							hotimage="file='image/btn_primary_hover.png'"
+							pushedimage="file='image/btn_primary_pressed.png'"/>
+					<Control/>
+				</HorizontalLayout>
+				<Control height="12"/>
+			</VerticalLayout>
+			<Control width="14"/>
+		</HorizontalLayout>
+
+		<Control height="8"/>
+	</VerticalLayout>
+</VerticalLayout>

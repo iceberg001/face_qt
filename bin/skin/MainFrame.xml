@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,36" size="800,600" mininfo="800,600" maxinfo="800,600"
+        bkimage="file='image/bg_main.png'" roundcorner="6,6">
+    <Font id="0" name="微软雅黑" size="12" bold="false" default="true" shared="false" />
+    <Font id="1" name="微软雅黑" size="10" bold="false" shared="false" />
+    <Font id="2" name="微软雅黑" size="18" bold="true" shared="false" />
+    <Font id="3" name="微软雅黑" size="12" bold="true" shared="false" />
+    <Font id="4" name="微软雅黑" size="20" bold="true" shared="false" />
+    <Font id="5" name="微软雅黑" size="16" bold="false" shared="false" />
+    <Font id="6" name="微软雅黑" size="26" bold="true" shared="false" />
+    <VerticalLayout name="root">
+
+        <!-- ===== 顶部标题栏 ===== -->
+        <HorizontalLayout height="36" bkcolor="#FF101828" childvalign="vcenter"  bkimage="file='image/bg_titlebar.png'">
+            <Control/>
+            <Label name="page_title" text="人脸识别考勤系统  -  人脸打卡" font="3" textcolor="#FFFFFFFF" align="center" width="520" height="36" bkimage="file='image/bg_titlebar.png'"/>
+            <Control/>
+			<Label name="clock_label" text="2026年11月26日 星期四  13:28:36" font="3" textcolor="#FFFFFFFF" autocalcwidth="true" align="vcenter"/>
+			<Control width="10"/>
+			<Button name="min_btn" tooltip="最小化" width="32" height="24" normalimage="file='image/winbtn_min.png'" hotimage="file='image/winbtn_min.png'" pushedimage="file='image/winbtn_min.png'"/>
+
+			<Button name="close_btn" tooltip="关闭" width="32" height="24" normalimage="file='image/winbtn_close.png'" hotimage="file='image/winbtn_close_hover.png'" pushedimage="file='image/winbtn_close_hover.png'"/>
+        </HorizontalLayout>
+
+        <!-- ===== 主体 ===== -->
+        <HorizontalLayout>
+
+            <!-- 左侧导航（nav_item 素材 180x44 原尺寸） -->
+            <VerticalLayout width="120" bkimage="file='image/bg_sidebar.png'">
+                <Control height="14"/>
+                <HorizontalLayout height="44">
+                    <Control width="14"/>
+                    <Label width="36" height="36" bkimage="file='image/logo.png'" padding="0,4,0,4"/>
+                    <Control width="8"/>
+                    <VerticalLayout>
+                        <Label text="智慧人脸考勤" font="3" textcolor="#FFE4EAF4" height="22"/>
+                        <Label text="INTELLIGENT ATTENDANCE" font="1" textcolor="#FF6B7A94" height="14"/>
+                    </VerticalLayout>
+                </HorizontalLayout>
+                <Control height="12"/>
+
+                <Option name="tab_clock" text="人脸打卡" font="0" width="180" height="44"
+                        textcolor="#FF94A3B8" selectedtextcolor="#FF2DDCF0" textpadding="52,0,0,0"
+                        normalimage="file='image/nav_item_normal.png'"
+                        hotimage="file='image/nav_item_hover.png'"
+                        pushedimage="file='image/nav_item_hover.png'"
+                        selectedimage="file='image/nav_item_selected.png'" selected="true"/>
+                <Option name="tab_enroll" text="人脸录入" font="0" width="180" height="44"
+                        textcolor="#FF94A3B8" selectedtextcolor="#FF2DDCF0" textpadding="52,0,0,0"
+                        normalimage="file='image/nav_item_normal.png'"
+                        hotimage="file='image/nav_item_hover.png'"
+                        pushedimage="file='image/nav_item_hover.png'"
+                        selectedimage="file='image/nav_item_selected.png'"/>
+                <Option name="tab_report" text="统计报表" font="0" width="180" height="44"
+                        textcolor="#FF94A3B8" selectedtextcolor="#FF2DDCF0" textpadding="52,0,0,0"
+                        normalimage="file='image/nav_item_normal.png'"
+                        hotimage="file='image/nav_item_hover.png'"
+                        pushedimage="file='image/nav_item_hover.png'"
+                        selectedimage="file='image/nav_item_selected.png'"/>
+                <Option name="tab_employee" text="人员管理" font="0" width="180" height="44"
+                        textcolor="#FF94A3B8" selectedtextcolor="#FF2DDCF0" textpadding="52,0,0,0"
+                        normalimage="file='image/nav_item_normal.png'"
+                        hotimage="file='image/nav_item_hover.png'"
+                        pushedimage="file='image/nav_item_hover.png'"
+                        selectedimage="file='image/nav_item_selected.png'"/>
+                <Option name="tab_setting" text="系统设置" font="0" width="180" height="44"
+                        textcolor="#FF94A3B8" selectedtextcolor="#FF2DDCF0" textpadding="52,0,0,0"
+                        normalimage="file='image/nav_item_normal.png'"
+                        hotimage="file='image/nav_item_hover.png'"
+                        pushedimage="file='image/nav_item_hover.png'"
+                        selectedimage="file='image/nav_item_selected.png'"/>
+
+                <!-- 导航图标（float 叠加在 nav_item 背景之上，Option 非容器无法内嵌） -->
+                <Label float="true" pos="18,84,34,100" bkimage="file='image/icon_nav_clock.png'" mouse="false"/>
+                <Label float="true" pos="18,128,34,144" bkimage="file='image/icon_nav_face.png'" mouse="false"/>
+                <Label float="true" pos="18,172,34,188" bkimage="file='image/icon_nav_chart.png'" mouse="false"/>
+                <Label float="true" pos="18,216,34,232" bkimage="file='image/icon_nav_users.png'" mouse="false"/>
+                <Label float="true" pos="18,260,34,276" bkimage="file='image/icon_nav_settings.png'" mouse="false"/>
+
+                <Control/>
+                <HorizontalLayout height="44" bkcolor="#FF121A2A">
+					<Control/>
+                    <VerticalLayout>
+                        <Label text="管理员" font="3" textcolor="#FFE4EAF4" height="18"/>
+                        <Label text="administrator" font="3" textcolor="#FF6B7A94" height="14"/>
+                    </VerticalLayout>
+					<Control/>
+                </HorizontalLayout>
+            </VerticalLayout>
+
+            <!-- 右侧 node 容器 -->
+            <VerticalLayout name="content" bkcolor="#00000000">
+                <NodeClock name="node_clock" visible="true"/>
+                <NodeEnroll name="node_enroll" visible="false"/>
+                <NodeReport name="node_report" visible="false"/>
+                <NodeEmployee name="node_employee" visible="false"/>
+                <NodeSetting name="node_setting" visible="false"/>
+            </VerticalLayout>
+
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

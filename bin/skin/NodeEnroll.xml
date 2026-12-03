@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VerticalLayout bkcolor="#FF0D1626">
+<VerticalLayout>
+
+    <!-- 标题 -->
+    <HorizontalLayout height="40">
+		<Control/>
+        <VerticalLayout>
+            <Label text="人脸录入" font="4" textcolor="#FFE4EAF4" height="28"/>
+        </VerticalLayout>
+        <Control/>
+    </HorizontalLayout>
+
+    <HorizontalLayout inset="10,10,10,10">
+        <!-- ===== 左：照片采集 ===== -->
+        <VerticalLayout width="300" bkimage="file='image/panel_form.png'" >
+            <!-- 采集舞台 -->
+            <HorizontalLayout height="220">
+                <Control/>
+                <VerticalLayout width="190" height="220">
+                    <Control name="enroll_preview" float="true" pos="8,8,182,212" bkimage="file='image/face_sample_female.png'" bkcolor="#FF0A1424"/>
+                    <Label float="true" pos="0,0,190,220" bkimage="file='image/face_capture_frame.png'"/>
+                </VerticalLayout>
+                <Control/>
+            </HorizontalLayout>
+
+            <Control height="6"/>
+            <Label name="enroll_tip" text="正对摄像头，保持光线充足后点击拍照采集" font="3" textcolor="#FFFFFFFF" height="20" align="center"/>
+            <Control height="6"/>
+
+            <!-- 按钮（btn_primary 155x46 / btn_secondary 148x46 原尺寸） -->
+            <HorizontalLayout height="46">
+                <Control/>
+                <Button name="btn_capture" text="拍照采集" font="0" width="170" height="46"
+                        textcolor="#FF06202A"
+                        normalimage="file='image/btn_primary_normal.png'"
+                        hotimage="file='image/btn_primary_hover.png'"
+                        pushedimage="file='image/btn_primary_pressed.png'"/>
+                <Control/>
+            </HorizontalLayout>
+            <Control height="8"/>
+            <HorizontalLayout height="46">
+                <Control/>
+                <Button name="btn_retake" text="重新拍摄" font="0" width="170" height="46"
+                        textcolor="#FFC9D4E4"
+                        normalimage="file='image/btn_secondary_normal.png'"
+                        hotimage="file='image/btn_secondary_hover.png'"
+                        pushedimage="file='image/btn_secondary_pressed.png'"/>
+                <Control/>
+            </HorizontalLayout>
+            <Control height="8"/>
+            <HorizontalLayout height="46">
+                <Control/>
+                <Button name="btn_upload" text="上传照片" font="0" width="170" height="46"
+                        textcolor="#FFC9D4E4"
+                        normalimage="file='image/btn_secondary_normal.png'"
+                        hotimage="file='image/btn_secondary_hover.png'"
+                        pushedimage="file='image/btn_secondary_pressed.png'"/>
+                <Control/>
+            </HorizontalLayout>
+
+            <Control height="8"/>
+            <Label name="enroll_samples" text="已采集样本 0 / 10" font="1" textcolor="#FF6B7A94" height="18" align="center"/>
+            <Control/>
+        </VerticalLayout>
+
+		<Control width="14"/>
+
+        <!-- ===== 右：员工信息 ===== -->
+        <VerticalLayout bkimage="file='image/panel_form.png'" >
+            <HorizontalLayout height="20">
+                <Control width="14"/>
+                <Label width="16" height="16" bkimage="file='image/icon_user.png'" padding="0,2,0,2"/>
+                <Label text="选择员工并录入人脸" font="3" textcolor="#FFE4EAF4" autocalcwidth="true" padding="6,2,0,0"/>
+                <Control/>
+            </HorizontalLayout>
+            <Control height="6"/>
+
+            <!-- 员工选择（combox2 336x26 原尺寸） -->
+            <HorizontalLayout height="26">
+                <Control width="14"/>
+                <Label text="员工" font="1" textcolor="#FFA0AEC0" width="34" align="vcenter"/>
+                <Combo name="enroll_employee_combo"  height="26" font="0" textcolor="#FFE4EAF4"
+                       textpadding="8,0,0,0"
+                       normalimage="file='image/combo.png' source='0,0,104,26' corner='3,3,15,3'"
+                       hotimage="file='image/combo.png' source='0,26,104,52' corner='3,3,15,3'"
+                       pushedimage="file='image/combo.png' source='0,52,104,78' corner='3,3,15,3'"
+                       itemtextcolor="#FFE4EAF4" itemhottextcolor="#FF2DDCF0" itemseltextcolor="#FF2DDCF0"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+            <Control height="6"/>
+            <!-- 选中员工信息（input 300x36 原尺寸） -->
+            <HorizontalLayout height="36">
+                <Control width="14"/>
+                <Label text="姓名" font="1" textcolor="#FFA0AEC0" width="34" align="vcenter"/>
+                <Label name="enroll_name_info" text="-" font="0" textcolor="#FFE4EAF4" height="36" bkimage="file='image/input_normal.png'" textpadding="8,0,0,0" align="vcenter"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+            <Control height="4"/>
+            <HorizontalLayout height="36">
+                <Control width="14"/>
+                <Label text="部门" font="1" textcolor="#FFA0AEC0" width="34" align="vcenter"/>
+                <Label name="enroll_dept_info" text="-" font="0" textcolor="#FFE4EAF4" height="36" bkimage="file='image/input_normal.png'" textpadding="8,0,0,0" align="vcenter"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+            <Control height="4"/>
+            <HorizontalLayout height="36">
+                <Control width="14"/>
+                <Label text="岗位" font="1" textcolor="#FFA0AEC0" width="34" align="vcenter"/>
+                <Label name="enroll_position_info" text="-" font="0" textcolor="#FFE4EAF4" height="36" bkimage="file='image/input_normal.png'" textpadding="8,0,0,0" align="vcenter"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+            <Control height="4"/>
+            <HorizontalLayout height="36">
+                <Control width="14"/>
+                <Label text="手机号" font="1" textcolor="#FFA0AEC0" width="34" align="vcenter"/>
+                <Label name="enroll_phone_info" text="-" font="0" textcolor="#FFE4EAF4" height="36" bkimage="file='image/input_normal.png'" textpadding="8,0,0,0" align="vcenter"/>
+                <Control width="14"/>
+            </HorizontalLayout>
+
+            <!-- 采集照片预览 -->
+            <Control height="6"/>
+            <HorizontalLayout height="102">
+				<Control/>
+                <VerticalLayout>
+                    <Label text="采集照片预览" font="1" textcolor="#FFA0AEC0" height="14"/>
+                    <Control height="2"/>
+                    <HorizontalLayout height="84">
+                        <Label name="enroll_photo_preview" width="112" height="84" bkcolor="#FF0A1424"/>
+                        <Control/>
+                    </HorizontalLayout>
+                </VerticalLayout>
+                <Control/>
+            </HorizontalLayout>
+
+            <Control height="6"/>
+            <Label name="enroll_sample_label" text="已采集样本 0 / 10" font="1" textcolor="#FFA0AEC0" height="16" align="center"/>
+
+            <!-- 头像样本网格 -->
+            <HorizontalLayout height="44">
+				<Control/>
+                <Label name="sample_1" width="38" height="38" bkimage="file='image/avatar_placeholder.png'" padding="0,3,0,3"/>
+                <Control width="6"/>
+                <Label name="sample_2" width="38" height="38" bkimage="file='image/avatar_placeholder.png'" padding="0,3,0,3"/>
+                <Control width="6"/>
+                <Label name="sample_3" width="38" height="38" bkimage="file='image/avatar_placeholder.png'" padding="0,3,0,3"/>
+                <Control width="6"/>
+                <Label name="sample_4" width="38" height="38" bkimage="file='image/avatar_placeholder.png'" padding="0,3,0,3"/>
+                <Control width="6"/>
+                <Label name="sample_5" width="38" height="38" bkimage="file='image/avatar_placeholder.png'" padding="0,3,0,3"/>
+                <Control/>
+            </HorizontalLayout>
+
+            <Control/>
+            <!-- 确认 / 取消（btn_primary 155x46 / btn_secondary 148x46 原尺寸） -->
+            <HorizontalLayout height="46">
+                <Control/>
+                <Button name="btn_confirm_enroll" text="确认录入" font="0" height="46"
+                        textcolor="#FF06202A"
+                        normalimage="file='image/btn_primary_normal.png'"
+                        hotimage="file='image/btn_primary_hover.png'"
+                        pushedimage="file='image/btn_primary_pressed.png'"/>
+                <Control width="10"/>
+                <Button name="btn_cancel_enroll" text="取消" font="0" height="46"
+                        textcolor="#FFC9D4E4"
+                        normalimage="file='image/btn_secondary_normal.png'"
+                        hotimage="file='image/btn_secondary_hover.png'"
+                        pushedimage="file='image/btn_secondary_pressed.png'"/>
+                <Control/>
+            </HorizontalLayout>
+        </VerticalLayout>
+
+    </HorizontalLayout>
+</VerticalLayout>
+</VerticalLayout>
